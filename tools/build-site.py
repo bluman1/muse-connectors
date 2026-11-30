@@ -34,6 +34,7 @@ CATEGORIES = {
     # finance
     "stripe": "Finance", "mercury": "Finance", "wise": "Finance",
     "alphavantage": "Finance",
+    "dexpaprika": "Finance",
     # ai
     "openai": "AI", "anthropic": "AI", "huggingface": "AI",
     "elevenlabs": "AI", "openrouter": "AI",
