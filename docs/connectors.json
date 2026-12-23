@@ -1451,11 +1451,11 @@
   },
   {
     "id": "wa2agent",
-    "name": "wa2agent (WhatsApp, read-only)",
-    "tagline": "Muse reads the WhatsApp groups you choose and turns them into events, tasks and a daily brief. Read-only; message text reaches Muse encrypted, and you unlock it with your own key.",
-    "auth": "wa2agent MCP access key (per-user, vault page \u2192 Connect your agent \u2192 Create credential)",
+    "name": "wa2agent (WhatsApp)",
+    "tagline": "Free, encrypted WhatsApp access for your AI agent. Muse reads new messages from the chats and groups you pick, with the text kept encrypted.",
+    "auth": "Browser sign-in and approval (custom connector, no API key)",
     "hosts": [
-      "your vault host (vault-<id>.wa2agent.link)"
+      "wa2agent.link"
     ],
     "category": "Communication"
   },

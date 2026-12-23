@@ -882,10 +882,10 @@ Auth: personal token (per-user, vercel.com/account/tokens)
 Allowed hosts: api.vercel.com
 Install: https://raw.githubusercontent.com/bluman1/muse-connectors/main/connectors/vercel/SKILL.md
 
-# wa2agent (WhatsApp, read-only) (wa2agent)
-Muse reads the WhatsApp groups you choose and turns them into events, tasks and a daily brief. Read-only; message text reaches Muse encrypted, and you unlock it with your own key.
-Auth: wa2agent MCP access key (per-user, vault page → Connect your agent → Create credential)
-Allowed hosts: your vault host (vault-<id>.wa2agent.link)
+# wa2agent (WhatsApp) (wa2agent)
+Free, encrypted WhatsApp access for your AI agent. Muse reads new messages from the chats and groups you pick, with the text kept encrypted.
+Auth: Browser sign-in and approval (custom connector, no API key)
+Allowed hosts: wa2agent.link
 Install: https://raw.githubusercontent.com/bluman1/muse-connectors/main/connectors/wa2agent/SKILL.md
 
 # Webflow (webflow)
